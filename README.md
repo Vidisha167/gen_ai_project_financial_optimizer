@@ -45,6 +45,18 @@ financial_optimizer_5/
 |   |-- reward_calculator.py
 |   |-- cost_calculator.py
 |   `-- net_value.py
+|--assets/
+|  |--screenshots/
+|      |-screenshot_1.png
+|      |-screenshot_2.png
+|      |-screenshot_3.png
+|      |-screenshot_4.png
+|      |-screenshot_5.png
+|      |-screenshot_6.png
+|      |-screenshot_7.png
+|      |-screenshot_8.png
+|      |-screenshot_9.png
+|      |-screenshot_10.png
 `-- main.py
 ```
 
@@ -186,5 +198,37 @@ This creates the local Chroma database under `rag/vector_store/`.
 This repository contains generated artifacts and local database files that should not usually be committed, which is why they are excluded in `.gitignore`.
 
 Important: if a real API key was previously committed locally, rotate that key and avoid publishing it. Moving the code to environment variables protects future commits, but it does not erase older history automatically.
+
+
+## SCREENSHOTS
+
+### Profiling Agent
+
+![Profiling Agent Step 1](assets/screenshots/screenshot_1.png)
+
+![Profiling Agent Step 2](assets/screenshots/screenshot_2.png)
+
+![Profiling Agent Step 2](assets/screenshots/screenshot_3.png)
+
+![Profiling Agent Step 2](assets/screenshots/screenshot_4.png)
+
+### Simulation 
+
+![Simulation Output](assets/screenshots/screenshot_5.png)
+
+### Generation Agent 
+
+![Generation output](assets/screenshots/screenshot_6.png)
+
+### Q & A Followup
+
+![qna output](assets/screenshots/screenshot_7.png)
+
+![qna output](assets/screenshots/screenshot_8.png)
+
+![qna output](assets/screenshots/screenshot_9.png)
+
+![qna output](assets/screenshots/screenshot_10.png)
+
 
 

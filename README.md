@@ -188,23 +188,3 @@ This repository contains generated artifacts and local database files that shoul
 Important: if a real API key was previously committed locally, rotate that key and avoid publishing it. Moving the code to environment variables protects future commits, but it does not erase older history automatically.
 
 
-SCREENSHOTS OF OUTPUT:
-PROFILE AGENT:
-
-![Profiling Agent - Initial spending profile extraction](screenshot_1.png)
-
-![Profiling Agent - Correction: scooter fuel added](screenshot_2.png)
-
-![Profiling Agent - Correction: dining increased](screenshot_3.png)
-
-![Profiling Agent - Correction: entertainment lowered](screenshot_4.png)
-
-SIMULATION AGENT + GENERATION AGENT:
-
-![Recommendation output](screenshot_5.png)
-
-GENERATION AGENT - Q&A:
-
-![Q&A - Annual fee lookup](screenshot_6.png)
-
-![Q&A - Reward rates lookup](screenshot_7.png)
